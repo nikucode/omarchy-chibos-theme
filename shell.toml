@@ -1,0 +1,124 @@
+# Lifeless Liquid Glass — inspired by Glisse / Apple's Liquid Glass.
+# Original Lifeless hues; translucent surfaces with uniform pastel pink rims.
+
+[bar]
+background = "#243031"
+background-alpha = 0.56
+text = "#ffc5d3"
+active = "#ffc5d3"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(ffc5d3bb)"
+active-border-foreground = "rgba(ffc5d3bb)"
+
+[controls]
+normal-color = "#dcd6ce"
+normal-fill-alpha = 0.045
+normal-border = "hyprland.active-border"
+normal-border-width = 1
+normal-border-alpha = 0.45
+hover-cursor-color = "#dcd6ce"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "hyprland.active-border"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.85
+focus-color = "#dcd6ce"
+focus-fill-alpha = 0.10
+focus-border = "hyprland.active-border"
+focus-border-width = 1
+focus-border-alpha = 0.85
+selected-color = "#dcd6ce"
+selected-fill-alpha = 0.15
+selected-border = "hyprland.active-border"
+selected-border-width = 1
+selected-border-alpha = 0.70
+pressed-fill-alpha = 0.20
+selection-fill-alpha = 0.28
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+panel-padding = 20
+popup-padding = 16
+
+[font]
+base-size = 12
+
+[popups]
+background = "#243031"
+background-alpha = 0.58
+text = "#dcd6ce"
+border = "hyprland.active-border"
+border-alpha = 0.90
+border-width = 1
+
+[tooltip]
+background = "#243031"
+background-alpha = 0.78
+text = "#dcd6ce"
+border = "hyprland.active-border-foreground"
+border-alpha = 0.75
+border-width = 1
+
+[notifications]
+background = "#243031"
+background-alpha = 0.62
+text = "#dcd6ce"
+border = "hyprland.active-border"
+border-alpha = 0.90
+border-width = 1
+countdown = "#ffa3b8"
+
+[launcher]
+background = "#243031"
+background-alpha = 0.58
+text = "#dcd6ce"
+border = "hyprland.active-border-foreground"
+border-alpha = 0.95
+border-width = 1
+scrim = "#243031"
+scrim-alpha = 0.08
+selected-background = "#dcd6ce"
+selected-background-alpha = 0.14
+selected-text = "#dcd6ce"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 0.65
+
+[menu]
+background = "#243031"
+background-alpha = 0.56
+text = "#ffc5d3"
+border = "hyprland.active-border-foreground"
+border-alpha = 0.95
+border-width = 1
+scrim = "#243031"
+scrim-alpha = 0.08
+selected-background = "#dcd6ce"
+selected-background-alpha = 0.14
+selected-text = "#ffc5d3"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 0.65
+
+[polkit]
+background = "#243031"
+background-alpha = 0.72
+text = "#dcd6ce"
+text-error = "#c26a5a"
+border = "hyprland.active-border"
+border-error = "#ff9fb8"
+border-alpha = 0.90
+scrim = "#243031"
+scrim-alpha = 0.16
+accent = "#ffd1dc"
+
+[image-picker]
+scrim = "#243031"
+scrim-alpha = 0.28
+text = "#dcd6ce"
+selected-border = "#ffc5d3"
+selected-border-alpha = 1.0
+unselected-border = "#dcd6ce"
+unselected-border-alpha = 0.28
