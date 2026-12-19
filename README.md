@@ -2,7 +2,7 @@
 
 <br/>
 
-# Lifeless Liquid Glass
+# Chibos Theme
 
 **A pastel-pink, liquid-glass take on Lifeless for Omarchy.**  
 Deep slate base · Blush and rose accents · Translucent shell surfaces
@@ -19,23 +19,35 @@ Deep slate base · Blush and rose accents · Translucent shell surfaces
 
 ---
 
+![Chibos Theme preview](./preview.webp)
+
+---
+
 ## Install
 
 ```bash
-omarchy theme install https://github.com/nikucode/omarchy-lifeless-liquid-glass-theme.git
+omarchy theme install https://github.com/nikucode/omarchy-chibos-theme.git
 ```
 
-Omarchy clones the theme into `~/.config/omarchy/themes/lifeless-liquid-glass`, applies it, and generates the terminal configs and app colors from `colors.toml`.
+Omarchy clones the theme into `~/.config/omarchy/themes/chibos`, applies it, and generates the terminal configs and app colors from `colors.toml`.
 
 ```bash
 # Reapply after editing the theme
-omarchy theme set lifeless-liquid-glass
+omarchy theme set chibos
 
 # Update a git-installed theme
 omarchy theme update
 
 # Go back to the stock Lifeless theme
 omarchy theme set lifeless
+```
+
+### Zen Browser
+
+`userChrome.css` is included for Zen Browser users who want the pastel-pink chrome. Copy it into your Zen profile's `chrome/` folder, make sure `toolkit.legacyUserProfileCustomizations.stylesheets` is enabled in `about:config`, and restart Zen:
+
+```bash
+cp userChrome.css ~/.config/zen/<profile>/chrome/userChrome.css
 ```
 
 ---
@@ -73,6 +85,7 @@ omarchy theme set lifeless
 | `helix.toml`, `hermes.yaml`, `obsidian.css` | Helix, Hermes and Obsidian colors |
 | `claude.json`, `pi.json`, `t3code.json`, `vscode-theme.json` | Claude, Pi, T3 Code and VS Code palettes |
 | `hyprland-preview-share-picker.css` | Hyprland share-picker colors |
+| `userChrome.css` | Zen Browser chrome colors |
 | `chromium.theme` | Chromium title bar tint |
 | `backgrounds/` | Included wallpapers |
 
@@ -91,14 +104,14 @@ omarchy theme set lifeless
 
 ## Backgrounds
 
-Wallpapers live in [`backgrounds/`](./backgrounds). Cycle them with `omarchy theme bg next` or pick one from the background switcher; swap in your own images whenever you like.
+Two wallpapers live in [`backgrounds/`](./backgrounds): `rage.png` and `statue.png`. Cycle them with `omarchy theme bg next` or pick one from the background switcher; swap in your own images whenever you like.
 
 ---
 
 ## Credits
 
 - Original **Lifeless** theme by [@themiddlechildreal](https://github.com/themiddlechildreal/omarchy-lifeless-theme).
-- Pastel-pink **Lifeless Liquid Glass** variant by [nikucode](https://github.com/nikucode).
+- **Chibos Theme** variant by [nikucode](https://github.com/nikucode).
 - Inspired by [Glisse](https://glisse.kelvinzhang.com/) and Apple's Liquid Glass.
 
 ## License

@@ -1,0 +1,54 @@
+:root {
+  --zen-border-radius: 16px !important;
+}
+
+#tabbrowser-tabpanels,
+.browserSidebarContainer {
+  border-radius: 8px !important;
+}
+.tab-label {
+  color: #FFC5D3 !important;
+}
+
+.zen-current-workspace-indicator-name {
+  color: #FFC5D3   !important;
+}
+
+#urlbar-input,
+#urlbar .urlbar-input {
+  color: #FFC5D3   !important; /* pon aquí tu código de rosa */
+}
+
+#urlbar-input::placeholder {
+  color: #FFC5D3 !important;
+}
+
+/* Iconos de la barra: sidebar, atrás, adelante, recargar, traducir, ajustes de página, menú ... */
+:root,
+#nav-bar,
+#urlbar,
+#TabsToolbar {
+  --toolbarbutton-icon-fill: #FFC5D3 !important;
+  --toolbar-color: #FFC5D3 !important;
+  --toolbar-field-color: #FFC5D3 !important;
+  --urlbar-icon-fill-opacity: 1 !important;
+}
+
+.toolbarbutton-1,
+.urlbar-icon,
+#zen-sidebar-top-buttons toolbarbutton,
+#zen-sidebar-top-buttons .toolbarbutton-1 {
+  color: #FFC5D3 !important;
+  fill: #FFC5D3 !important;
+}
+
+/* Botón "New Tab" (el + y el texto) */
+#vertical-tabs-newtab-button,
+.tabs-newtab-button,
+#tabs-newtab-button,
+.zen-workspace-empty-space,
+.zen-workspace-empty-space label {
+  color: #FFC5D3 !important;
+  fill: #FFC5D3 !important;
+  --toolbarbutton-icon-fill: #FFC5D3 !important;
+}
