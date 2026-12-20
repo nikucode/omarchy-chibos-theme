@@ -104,7 +104,7 @@ cp userChrome.css ~/.config/zen/<profile>/chrome/userChrome.css
 
 ## Backgrounds
 
-Two wallpapers live in [`backgrounds/`](./backgrounds): `rage.png` and `statue.png`. Cycle them with `omarchy theme bg next` or pick one from the background switcher; swap in your own images whenever you like.
+Two wallpapers live in [`backgrounds/`](./backgrounds): `station.jpg` (a quiet platform under a heavy sky) and `courtyard.jpg` (a garden and engawa at dusk). Cycle them with `omarchy theme bg next` or pick one from the background switcher; swap in your own images whenever you like.
 
 ---
 
