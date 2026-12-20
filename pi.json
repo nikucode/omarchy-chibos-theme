@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
   "name": "omarchy-system",
   "vars": {
-    "background": "#1a1f2b",
+    "background": "#191717",
     "foreground": "#dcd6ce",
     "accent": "#ffc5d3",
-    "selectionBackground": "#2c3547",
+    "selectionBackground": "#332c2d",
     "selectionForeground": "#f5f1e8",
     "selectedBackground": "#5a3a41",
-    "color0": "#1a1f2b",
+    "color0": "#191717",
     "color1": "#ff8fa3",
     "color2": "#f78ca9",
     "color3": "#e07a98",
@@ -24,13 +24,13 @@
     "color13": "#c29ebd",
     "color14": "#d8a6bc",
     "color15": "#f5f1e8",
-    "panel": "#262a35",
-    "panelAlt": "#2d313b",
+    "panel": "#262324",
+    "panelAlt": "#2d2829",
     "panelPending": "#442b31",
     "panelSuccess": "#3a171f",
     "panelError": "#442b31",
-    "border": "#54565c",
-    "borderMuted": "#41444c",
+    "border": "#545051",
+    "borderMuted": "#403d3e",
     "mutedText": "#9a9897",
     "dimText": "#777779"
   },
@@ -88,8 +88,8 @@
     "bashMode": "color3"
   },
   "export": {
-    "pageBg": "#1a1f2b",
-    "cardBg": "#262a35",
-    "infoBg": "#2d313b"
+    "pageBg": "#191717",
+    "cardBg": "#262324",
+    "infoBg": "#2d2829"
   }
 }

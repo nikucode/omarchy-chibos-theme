@@ -1,5 +1,5 @@
 ## CAVA config — LIFELESS theme
-## Deep slate base -> rose/pink accents
+## Warm charcoal base -> rose/pink accents
 
 [general]
 framerate = 60
@@ -21,7 +21,7 @@ channels = stereo
 
 [color]
 gradient = 1
-gradient_color_1 = '#243031'
+gradient_color_1 = '#1a1818'
 gradient_color_2 = '#482930'
 gradient_color_3 = '#5e2f3c'
 gradient_color_4 = '#981a46'

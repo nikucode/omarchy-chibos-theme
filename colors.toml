@@ -1,7 +1,7 @@
 # ============================================================
 # CHIBOS THEME — Omarchy Theme
-# Aesthetic: deep slate base, blush and pastel pink accents,
-#            soft rose highlights on a dark slate canvas.
+# Aesthetic: warm charcoal base, blush and pastel pink accents,
+#            soft rose highlights on a neutral, rosy canvas.
 #            Still, quiet, and muted — like warm dusk.
 # Original Lifeless by @the2middlechild (themiddlechildreal)
 # Chibos Theme variant by nikucode
@@ -25,25 +25,25 @@ terminal_blur_radius = 28
 accent = "#ffc5d3"
 
 # ── Hyprland border gradient ──────────────────────────────────
-# Pastel pink → deep rose-slate: subtle, frosted borders.
+# Pastel pink → deep rose-umber: subtle, frosted borders.
 # Keeps the aesthetic clean and undistracting.
 hyprland_active_border   = "#ffc5d3 #482930 45deg"
-hyprland_inactive_border = "#2c3547"
+hyprland_inactive_border = "#332c2d"
 active_border_color      = "#ffc5d3"
 
 # ── Primary surfaces ─────────────────────────────────────────
-# deep slate — dark but not harsh
-background = "#243031"
+# warm charcoal — dark, neutral, without any blue cast
+background = "#1a1818"
 # pale sage-white, gentle on eyes
 foreground = "#dcd6ce"
 
 # ── Surface scale ────────────────────────────────────────────
-# deeper slate for panels
-dark_background    = "#12151e"
+# deeper charcoal for panels
+dark_background    = "#121010"
 # deepest layer
-darker_background  = "#0b0d13"
+darker_background  = "#0b0a0a"
 # raised surfaces, cards
-lighter_background = "#242b3a"
+lighter_background = "#292425"
 
 # ── Foreground scale ─────────────────────────────────────────
 # muted grey
@@ -54,8 +54,8 @@ light_foreground  = "#e8e3da"
 bright_foreground = "#f5f1e8"
 
 # ── Selection / muted ────────────────────────────────────────
-# cool dark selection
-selection = "#2c3547"
+# warm muted selection
+selection = "#332c2d"
 # secondary/disabled text; readable against dark and raised surfaces
 muted     = "#948e91"
 
@@ -90,6 +90,6 @@ bright_magenta = "#c29ebd"
 text          = "#dcd6ce"
 placeholder   = "#948e91"
 text-error    = "#d9836f"
-border        = "#2c3547"
+border        = "#332c2d"
 border-active = "#e0916a"
 border-error  = "#c26a5a"

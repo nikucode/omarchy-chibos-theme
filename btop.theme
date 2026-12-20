@@ -11,19 +11,19 @@ theme[title]="#dcd6ce"
 theme[hi_fg]="#ffc5d3"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#2c3547"
+theme[selected_bg]="#332c2d"
 
 # Foreground color of selected item in processes box
 theme[selected_fg]="#ffc5d3"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#262d3a"
+theme[inactive_fg]="#262222"
 
 # Color of text appearing on top of graphs, i.e uptime and current network graph scaling
 theme[graph_text]="#e8e3da"
 
 # Background color of the percentage meters
-theme[meter_bg]="#2c3547"
+theme[meter_bg]="#332c2d"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
 theme[proc_misc]="#e8e3da"
@@ -35,7 +35,7 @@ theme[net_box]="#ff8fa3"
 theme[proc_box]="#ffc5d3"
 
 # Box divider line and small boxes line color
-theme[div_line]="#262d3a"
+theme[div_line]="#262222"
 
 # Temperature graph color (Green -> Yellow -> Red)
 theme[temp_start]="#f78ca9"
@@ -83,10 +83,10 @@ theme[process_mid]="#ffd4de"
 theme[process_end]="#f2c6e0"
 
 # Graph gradient colors (spectrum shades from background to foreground)
-theme[gradient_color_0]="#1a1f2b"
-theme[gradient_color_1]="#242b3a"
-theme[gradient_color_2]="#2c3547"
-theme[gradient_color_3]="#262d3a"
+theme[gradient_color_0]="#191717"
+theme[gradient_color_1]="#292425"
+theme[gradient_color_2]="#332c2d"
+theme[gradient_color_3]="#262222"
 theme[gradient_color_4]="#948e91"
 theme[gradient_color_5]="#dcd6ce"
 theme[gradient_color_6]="#e8e3da"

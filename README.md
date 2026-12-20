@@ -5,13 +5,13 @@
 # Chibos Theme
 
 **A pastel-pink, liquid-glass take on Lifeless for Omarchy.**  
-Deep slate base · Blush and rose accents · Translucent shell surfaces
+Warm charcoal base · Blush and rose accents · Translucent shell surfaces
 
 <br/>
 
-![Omarchy](https://img.shields.io/badge/Omarchy-Quattro-ffc5d3?style=for-the-badge&labelColor=243031)
-![Mode](https://img.shields.io/badge/Mode-Dark-243031?style=for-the-badge&labelColor=ffc5d3)
-![License](https://img.shields.io/badge/License-MIT-ffc5d3?style=for-the-badge&labelColor=243031)
+![Omarchy](https://img.shields.io/badge/Omarchy-Quattro-ffc5d3?style=for-the-badge&labelColor=1a1818)
+![Mode](https://img.shields.io/badge/Mode-Dark-1a1818?style=for-the-badge&labelColor=ffc5d3)
+![License](https://img.shields.io/badge/License-MIT-ffc5d3?style=for-the-badge&labelColor=1a1818)
 
 <br/>
 
@@ -58,7 +58,7 @@ cp userChrome.css ~/.config/zen/<profile>/chrome/userChrome.css
 
 |  | Role | Hex |
 |:---:|:---|:---|
-| ![#243031](https://placehold.co/20x20/243031/243031) | Background (deep slate) | `#243031` |
+| ![#1a1818](https://placehold.co/20x20/1a1818/1a1818) | Background (warm charcoal) | `#1a1818` |
 | ![#dcd6ce](https://placehold.co/20x20/dcd6ce/dcd6ce) | Foreground (pale sage-white) | `#dcd6ce` |
 | ![#ffc5d3](https://placehold.co/20x20/ffc5d3/ffc5d3) | Accent (pastel pink) | `#ffc5d3` |
 | ![#ff8fa3](https://placehold.co/20x20/ff8fa3/ff8fa3) | Red (rose pink) | `#ff8fa3` |
@@ -93,10 +93,10 @@ cp userChrome.css ~/.config/zen/<profile>/chrome/userChrome.css
 
 ## Material
 
-- **Surfaces:** translucent slate panels over blur — bar at 56 %, popups at 58 %, notifications at 62 %, launcher at 58 %.
+- **Surfaces:** translucent charcoal panels over blur — bar at 56 %, popups at 58 %, notifications at 62 %, launcher at 58 %.
 - **Rims:** thin pastel-pink borders with a subtle solid-to-gradient treatment.
 - **Terminals:** 82 % opacity with blur, set in `colors.toml` and applied by Omarchy's generated terminal configs.
-- **Contrast:** blush highlights stay readable over the deep slate base, while warm terracotta and amber remain as secondary accents.
+- **Contrast:** blush highlights stay readable over the warm charcoal base, while warm terracotta and amber remain as secondary accents.
 
 > **Note:** Themes installed from a git repository cannot ship Lua files, terminal configs or `vscode.json` — Omarchy regenerates those from `colors.toml`. This repository only includes static color files and wallpapers that install cleanly.
 

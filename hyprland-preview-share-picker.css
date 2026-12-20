@@ -1,9 +1,9 @@
 @define-color foreground #dcd6ce;
-@define-color background #1a1f2b;
+@define-color background #191717;
 @define-color accent #ffc5d3;
-@define-color muted #262d3a;
-@define-color card_bg #242b3a;
-@define-color text_dark #1a1f2b;
+@define-color muted #262222;
+@define-color card_bg #292425;
+@define-color text_dark #191717;
 @define-color accent_hover #d4a6c4;
 @define-color selected_tab #ffc5d3;
 @define-color text #dcd6ce;

@@ -2,17 +2,17 @@
 
 .theme-dark, .theme-light {
   /* Core colors */
-  --background-primary: #1a1f2b;
-  --background-primary-alt: #1a1f2b;
-  --background-secondary: #1a1f2b;
-  --background-secondary-alt: #1a1f2b;
+  --background-primary: #191717;
+  --background-primary-alt: #191717;
+  --background-secondary: #191717;
+  --background-secondary-alt: #191717;
   --text-normal: #dcd6ce;
 
   /* Selection colors */
-  --text-selection: #2c3547;
+  --text-selection: #332c2d;
 
   /* Border color */
-  --background-modifier-border: #262d3a;
+  --background-modifier-border: #262222;
 
   /* Semantic heading colors */
   --text-title-h1: #ff8fa3;
@@ -43,10 +43,10 @@
 
   /* Tags */
   --tag-color: #ffb3c6;
-  --tag-background: #262d3a;
+  --tag-background: #262222;
 
   /* Graph */
-  --graph-line: #262d3a;
+  --graph-line: #262222;
   --graph-node: #ffc5d3;
   --graph-node-focused: #ffd4de;
   --graph-node-tag: #ffb3c6;
@@ -70,7 +70,7 @@
 .cm-s-obsidian span.cm-keyword { color: #ff8fa3; }
 .cm-s-obsidian span.cm-string { color: #f78ca9; }
 .cm-s-obsidian span.cm-number { color: #e07a98; }
-.cm-s-obsidian span.cm-comment { color: #262d3a; }
+.cm-s-obsidian span.cm-comment { color: #262222; }
 .cm-s-obsidian span.cm-operator { color: #ffd4de; }
 .cm-s-obsidian span.cm-def { color: #ffd4de; }
 

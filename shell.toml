@@ -2,7 +2,7 @@
 # Original Lifeless hues; translucent surfaces with uniform pastel pink rims.
 
 [bar]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.56
 text = "#ffc5d3"
 active = "#ffc5d3"
@@ -48,7 +48,7 @@ popup-padding = 16
 base-size = 12
 
 [popups]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.58
 text = "#dcd6ce"
 border = "hyprland.active-border"
@@ -56,7 +56,7 @@ border-alpha = 0.90
 border-width = 1
 
 [tooltip]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.78
 text = "#dcd6ce"
 border = "hyprland.active-border-foreground"
@@ -64,7 +64,7 @@ border-alpha = 0.75
 border-width = 1
 
 [notifications]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.62
 text = "#dcd6ce"
 border = "hyprland.active-border"
@@ -73,13 +73,13 @@ border-width = 1
 countdown = "#ffa3b8"
 
 [launcher]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.58
 text = "#dcd6ce"
 border = "hyprland.active-border-foreground"
 border-alpha = 0.95
 border-width = 1
-scrim = "#243031"
+scrim = "#1a1818"
 scrim-alpha = 0.08
 selected-background = "#dcd6ce"
 selected-background-alpha = 0.14
@@ -88,13 +88,13 @@ selected-border = "hyprland.active-border-foreground"
 selected-border-alpha = 0.65
 
 [menu]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.56
 text = "#ffc5d3"
 border = "hyprland.active-border-foreground"
 border-alpha = 0.95
 border-width = 1
-scrim = "#243031"
+scrim = "#1a1818"
 scrim-alpha = 0.08
 selected-background = "#dcd6ce"
 selected-background-alpha = 0.14
@@ -103,19 +103,19 @@ selected-border = "hyprland.active-border-foreground"
 selected-border-alpha = 0.65
 
 [polkit]
-background = "#243031"
+background = "#1a1818"
 background-alpha = 0.72
 text = "#dcd6ce"
 text-error = "#c26a5a"
 border = "hyprland.active-border"
 border-error = "#ff9fb8"
 border-alpha = 0.90
-scrim = "#243031"
+scrim = "#1a1818"
 scrim-alpha = 0.16
 accent = "#ffd1dc"
 
 [image-picker]
-scrim = "#243031"
+scrim = "#1a1818"
 scrim-alpha = 0.28
 text = "#dcd6ce"
 selected-border = "#ffc5d3"

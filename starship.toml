@@ -5,7 +5,7 @@
 # right_format = """$nodejs$python$rust$golang$lua$package$cmd_duration$time"""
 
 # [palettes.chaos]
-# background = "#243031"
+# background = "#1a1818"
 # foreground = "#d8d4c8"
 # muted      = "#9a978c"
 # accent     = "#E6E6E6"

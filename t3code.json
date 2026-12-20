@@ -1,11 +1,11 @@
 {
   "name": "Omarchy",
   "appearance": "dark",
-  "canvas": "#243031",
+  "canvas": "#1a1818",
   "accent": "#ffc5d3",
   "colors": {
-    "chrome": "#243031",
-    "toolbar": "#243031",
+    "chrome": "#1a1818",
+    "toolbar": "#1a1818",
     "toolbarForeground": "#dcd6ce",
     "toolbarBorder": "#948e91",
 
@@ -13,23 +13,23 @@
     "border": "#948e91",
     "focus": "#ffc5d3",
 
-    "sidebar": "#12151e",
+    "sidebar": "#121010",
     "sidebarForeground": "#dcd6ce",
     "sidebarBorder": "#948e91",
-    "sidebarRowHover": "#1e2129",
+    "sidebarRowHover": "#1e1b1b",
     "sidebarRowActive": "#472e34",
-    "sidebarRowSelected": "#2c3547",
+    "sidebarRowSelected": "#332c2d",
 
     "error": "#f29bb0",
     "warning": "#e3a1b6",
 
-    "codeBackground": "#12151e",
+    "codeBackground": "#121010",
     "codeForeground": "#dcd6ce",
 
-    "terminalBackground": "#243031",
+    "terminalBackground": "#1a1818",
     "terminalForeground": "#dcd6ce",
     "terminalCursor": "#f5f1e8",
-    "terminalSelection": "#2c3547",
+    "terminalSelection": "#332c2d",
     "terminalScrollbar": "#948e91",
     "terminalScrollbarHover": "#948e91"
   }
